@@ -4,6 +4,8 @@ accept = ["200..=299", "403", "429"]
 # Only the web.archive.org href is the real link, so skip the text copies.
 exclude = [
   '^https://web\.archive\.org/',
+  # ftc.gov answers bots and datacenter IPs with 404 (even its homepage), so a 404 there proves nothing.
+  '^https://www\.ftc\.gov/',
   '^http://firefox\.cita\.uiuc\.edu/$',
   '^http://wiki\.compiz\.org/Plugins/Ezoom$',
   '^http://www\.ablenetinc\.com/Assistive\-Technology/IntelliTools/IntelliKeys\-USB$',
